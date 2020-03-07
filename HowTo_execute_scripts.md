@@ -17,11 +17,17 @@ There are three types of files used by Altium Designer in the scripting system:
   * The script "form". If your script has graphical capabilities, it probably has a "form" file having the same name as the "unit": this is the definition for a window.
 
 
+# In video #
+
+Thanks to Petar PERISIN, you will be able to see most of the points covered in this tutorial in a [single and short video](https://www.youtube.com/watch?v=w62Hg0EqTVs).
+
+
 # Solution 1: "Run script" #
 
-From the "DXP" menu, click on "Run script" in the right column.
+AD18 and newer: From the "File" menu, clock on "Run Script".\
+AD17 and older: From the "DXP" menu, click on "Run script" in the right column.\
 A new window appears showing a list of available script, that is:
-  * Scripts made globally available in the preferences (DXP > Preferences > Scripting system > Global projects). This requires to have a project script file (`*.PrjScr`).
+  * Scripts made globally available in the preferences (Preferences > Scripting system > Global projects). This requires to have a project script file (`*.PrjScr`).
   * Scripts available in the Projects panel, either because they are part of a project or because they are open as free documents.
 
 The list is actually a tree of this form:
@@ -39,25 +45,20 @@ _The script itself is visible but some functions are missing in the list ? Do th
 Want to have access to a script by a menu entry?
 
 You have two possible starting points:
-  * DXP > Customize
+  * DXP > Customize (only with AD17 and older)
   * Right-click on an existing menu > Customize
 
-Then in the section `[Scripts]` you get a list similar to the one from "DXP > Run script". Drag and drop the requested script file or function in the menu bar, then customize the menu entry with a name, description, image, shortcuts, etc.
+Then in the section `[Scripts]` you get a list similar to the one from the "Run script" dialog. Drag and drop the requested script file or function in the menu bar, then customize the menu entry with a name, description, image, shortcuts, etc.
 When you have closed the "Customize" dialog, your menu entry becomes fully functional and must launch your script properly.
 
 
 # Solution 3: New toolbar #
 
 If you prefer to not put your dedicated script launchers inside the main menu, you can create your own toolbar:
-  1. DXP > Customize
+  1. "DXP > Customize" or "Right-click on an existing menu > Customize"
   1. Switch to the "Toolbars" tab
   1. Click on "New", give your toolbar a name
 
 Now that you can find your new (but empty) toolbar in the Altium Designer interface, you can follow the steps of Solution 2 to add a link to a script.
 
 _Cannot locate your freshly created toolbar? Disable then re-enable it, you would probably see it as a "flash" appearing between existing menus._
-
-
-# In video #
-
-Thanks to Petar PERISIN, you will be able to see most of the points covered in this tutorial in a [single and short video](https://www.youtube.com/watch?v=w62Hg0EqTVs).
