@@ -1,12 +1,10 @@
 # Introduction #
 
-In this tutorial, we would try to guide you through the process of executing scripts in Altium Designer.
+As an alternative to the official ["running scripts" help page](https://techdocs.altium.com/display/SCRT/Running+Scripts+in+Altium+Designer), we would try to guide you as simply a we can through the process of executing scripts in Altium Designer.
 There are 3 ways of doing this:
   1. The "Run script" command
   1. A custom menu item
   1. A custom toolbar
-
-For advanced information about scripting in Altium Designer, please refer to [the official documentation](http://techdocs.altium.com/display/SCRT/Scripting).
 
 
 # Understanding Altium script files #
