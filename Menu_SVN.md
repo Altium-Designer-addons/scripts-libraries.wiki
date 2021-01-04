@@ -1,6 +1,6 @@
 # A menu for SVN actions
 
-![custom SVN menu](https://github.com/Altium-Designer-addons/scripts-libraries/raw/master/Menu_SVN/Menu_SVN_AD19.png)
+![custom SVN menu](https://github.com/Altium-Designer-addons/scripts-libraries/raw/master/UI%20customizations/Menu_SVN/Menu_SVN_AD19.png)
 
 
 ## Contexts
@@ -31,11 +31,11 @@ Each function can work **only if** you have the **focus** on a document. A menu 
 |Lock|CTRL + ALT + K|
 |Unlock|CTRL + ALT + N|
 |Refresh|CTRL + ALT + F|
-|TSVN Commit folder (2)|CTRL + ALT + PgUp|Needs TortoiseSVN installed + [this script](https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/TortoiseSVN), see the prerequisites below|
-|TSVN Update folder (2)|CTRL + ALT + PgDn|Needs TortoiseSVN installed + [this script](https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/TortoiseSVN), see the prerequisites below|
+|TSVN Commit folder (2)|CTRL + ALT + PgUp|Needs TortoiseSVN installed + [this script](https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/Scripts%20-%20Misc/TortoiseSVN), see the prerequisites below|
+|TSVN Update folder (2)|CTRL + ALT + PgDn|Needs TortoiseSVN installed + [this script](https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/Scripts%20-%20Misc/TortoiseSVN), see the prerequisites below|
 |Commit whole project (1)|CTRL + ALT + M|
 |Update whole project (1)|CTRL + ALT + U|
-|Revert local modifications|CTRL + ALT + V|Needs [this script](https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/BetterRevertVCS), see the prerequisites below|
+|Revert local modifications|CTRL + ALT + V|Needs [this script](https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/Scripts%20-%20Misc/BetterRevertVCS), see the prerequisites below|
 |Add to version control|CTRL + ALT + I|"Insert"|
 |Remove from version control|CTRL + ALT + D|"Delete"
 
@@ -50,9 +50,9 @@ Each function can work **only if** you have the **focus** on a document. A menu 
 Before the creation of the menu you need to follow those instructions:
 1. Create a folder named exactly "AltiumDesigner_AddOns" on your root drive C:\
 1. Create two other folders into "C:\AltiumDesigner_AddOns\": "MenuIcons" and "Scripts"
-1. Download the content of https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/Menu_SVN/Icons and put it into the directory "C:\AltiumDesigner_AddOns\MenuIcons\Menu_SVN"
-1. Download the content of https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/BetterRevertVCS and put it into the directory "C:\AltiumDesigner_AddOns\Scripts\BetterRevertVCS"
-1. Download the content of https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/TortoiseSVN and put it into the directory "C:\AltiumDesigner_AddOns\Scripts\TortoiseSVN"
+1. Download the content of https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/UI%20customizations/Menu_SVN/Icons and put it into the directory "C:\AltiumDesigner_AddOns\MenuIcons\Menu_SVN"
+1. Download the content of https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/Scripts%20-%20Misc/BetterRevertVCS and put it into the directory "C:\AltiumDesigner_AddOns\Scripts\BetterRevertVCS"
+1. Download the content of https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/Scripts%20-%20Misc/TortoiseSVN and put it into the directory "C:\AltiumDesigner_AddOns\Scripts\TortoiseSVN"
 1. Install [TortoiseSVN](https://tortoisesvn.net) (free and open source) to get the full potential of the TortoiseSVN script and menu
 
 You should now have the following folder structure:  
@@ -71,17 +71,17 @@ You should now have the following folder structure:
 
 ### Import the menu
 Now that everything is ready:
-1. Load the [pre-made preferences file](https://github.com/Altium-Designer-addons/scripts-libraries/raw/master/Menu_SVN/Menu_SVN.DXPPrf) into the Altium Designer preferences.
+1. Load the [pre-made preferences file](https://github.com/Altium-Designer-addons/scripts-libraries/raw/master/UI%20customizations/Menu_SVN/Menu_SVN.DXPPrf) into the Altium Designer preferences.
 1. Deselect all options but "System > Customizations" like in the screen capture below and click OK.
 1. Restart Altium Designer.
 
-![how to import a custom menu](https://github.com/Altium-Designer-addons/scripts-libraries/raw/master/Menu_SVN/Load_Custom_Menus_Altium.png)
+![how to import a custom menu](https://github.com/Altium-Designer-addons/scripts-libraries/raw/master/UI%20customizations/Menu_SVN/Load_Custom_Menus_Altium.png)
 
 
 ## Appendix: Manual creation of your own menu
 
 Instead of importing a configuration file, you can manually edit the `DXP.RCS` file which describes the menu structure and actions.\
-[Read the full instructions](https://github.com/Altium-Designer-addons/scripts-libraries/blob/master/Menu_SVN/README.md)
+[Read the full instructions](https://github.com/Altium-Designer-addons/scripts-libraries/blob/master/UI%20customizations/Menu_SVN/README.md)
 
 Or you can do it the hard way by re-creating the menu yourself. Use "DXP > Customize" or right-click on any menu item and choose "Customize".
 
