@@ -9,7 +9,7 @@ Improved by Justin MASSIOT
   1. Check the "copy to clipboard" checkbox if you want to directly paste the result somewhere.
   1. Press enter or click the small 'Convert' button.
 
-![Image capture of mil_mm_conv](https://github.com/Altium-Designer-addons/scripts-libraries/raw/master/mil-mm-conv/mil-mm-conv.png)
+![Image capture of mil_mm_conv](https://github.com/Altium-Designer-addons/scripts-libraries/raw/master/Scripts%20-%20Misc/mil-mm-conv/mil-mm-conv.png)
 
 ## Cool features
 
@@ -24,10 +24,6 @@ Improved by Justin MASSIOT
 * The result can be automatically copied to the Windows clipboard, in order to paste it wherever you want.
 * The input value is shown with a foreground color, and the copied value with a background color.
 * The converter is fully customizable for your own needs, see [the dedicated section](#customizing-the-converter).
-
-## Download it
-
-[Download the latest version of the converter](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Altium-Designer-addons/scripts-libraries/tree/master/mil-mm-conv)
 
 ## Customizing the converter
 
