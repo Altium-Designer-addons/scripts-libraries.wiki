@@ -1,1 +1,0 @@
-Moved here: https://github.com/Altium-Designer-addons/scripts-libraries/blob/master/Document%20templates/AltiumPCBProjectTemplate/README.md
