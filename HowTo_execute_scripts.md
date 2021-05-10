@@ -1,1 +1,1 @@
-Content moved to https://github.com/Altium-Designer-addons/scripting-reference/blob/master/HowTo_execute_scripts.md
+Content moved to https://github.com/Altium-Designer-addons/scripts-libraries/blob/master/HowTo_execute_scripts.md
